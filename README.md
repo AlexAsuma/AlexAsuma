@@ -18,9 +18,7 @@ CS undergrad focused on defensive cybersecurity. I write low-level C/C++, build 
 🤔 &nbsp;I'm looking for help with **Simulating realistic enterprise network attacks to practice incident response**  
 💬 &nbsp;Ask me about **Compiling packages with yay, customizing KDE Plasma, or optimizing pnpm workspaces**  
 😄 &nbsp;Pronouns: **he/him**  
-⚡ &nbsp;Fun fact: **When I'm taking a break from terminal windows, I'm usually deploying tactical drops in COD: Mobile as Asuma**
 
-### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
