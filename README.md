@@ -19,7 +19,6 @@ CS undergrad focused on defensive cybersecurity. I write low-level C/C++, build 
 💬 &nbsp;Ask me about **Compiling packages with yay, customizing KDE Plasma, or optimizing pnpm workspaces**  
 😄 &nbsp;Pronouns: **he/him**  
 
-
 <p align="left">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -71,9 +70,11 @@ CS undergrad focused on defensive cybersecurity. I write low-level C/C++, build 
 
 ### 📊 GitHub Stats
 
+### 📊 GitHub Stats
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=AlexAsuma&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=AlexAsuma&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img width="49%" src="./assets/stats.svg" alt="AlexAsuma GitHub Stats" />
+  <img width="49%" src="./assets/langs.svg" alt="AlexAsuma Top Languages" />
 </p>
 
 ### 📈 Contribution Graph
