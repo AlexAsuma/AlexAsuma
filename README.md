@@ -70,8 +70,6 @@ CS undergrad focused on defensive cybersecurity. I write low-level C/C++, build 
 
 ### 📊 GitHub Stats
 
-### 📊 GitHub Stats
-
 <p align="center">
   <img width="49%" src="./assets/stats.svg" alt="AlexAsuma GitHub Stats" />
   <img width="49%" src="./assets/langs.svg" alt="AlexAsuma Top Languages" />
